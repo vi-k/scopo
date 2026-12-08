@@ -31,11 +31,14 @@
 
    Не трогать: каталоги агентов `.claude/` и `.superpowers/`.
 
-   **Дерево:** `main`; работа влита из копии `worktree-async-job-1-1`
-   fast-forward, копия и ветка удалены. `origin/main` — `ee2b0f0`, сверх него
-   три коммита этой работы, не отправлены: push — по слову владельца.
-   Основная копия закреплена на 3.38.1 (`.fvmrc`, `.fvm/`,
-   `.vscode/settings.json` — вне git).
+   **Дерево:** `main`; работа отправлена 2026-12-08 по слову владельца,
+   `origin/main` — `098b241`. Перед отправкой GitHub отклонил push (GH007:
+   приватный email в коммитах), и три коммита работы пересозданы с автором
+   `15190393+vi-k@users.noreply.github.com`: `458b59e` (бывший `6519923`),
+   `31b9eaf` (бывший `2493cfd`), `098b241`. Локальный `user.email` из
+   `.git/config` убран, действует глобальный noreply. Поверх `origin/main` —
+   только эта поправка handoff. Основная копия закреплена на 3.38.1
+   (`.fvmrc`, `.fvm/`, `.vscode/settings.json` — вне git).
 
 ## Решения владельца, которые действуют дальше
 
@@ -197,12 +200,12 @@ CI: `.github/workflows/ci.yml`, `gate` на полу, `ceiling` на stable
 ## Проверки
 
 Последний прогон — гейт §6 на Flutter 3.38.1 и `async_job` 1.1.1 (2026-12-08,
-на `6519923`, в копии): **824 теста**, консоль без единого отчёта
+на `458b59e`, бывшем `6519923`, в копии): **824 теста**, консоль без единого отчёта
 `FlutterError`; демо **10**, quickstart **1**; четыре `analyze` (корневой
 охватывает и `tool/`) — `No issues found!`; format — 130 файлов, 0 changed;
 dartdoc — 0 warnings, 0 errors; переводы актуальны: **17**;
 `tool/check_doc_examples.dart` — 115 PASS, 8 SKIP, 0 FAIL; публикационный
-dry-run — 0 warnings (и на `2493cfd`, после правки `CHANGELOG.md`).
+dry-run — 0 warnings (и на `31b9eaf`, после правки `CHANGELOG.md`).
 
 Проверка комплекта `tool/consumer_validation` без исполнителя (шаг 3
 `docs/consumer-validation.md`: `prepare.sh` на `c5a76f0`, затем
