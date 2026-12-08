@@ -21,7 +21,7 @@ dependencies:
   # One minor version: scopo extends `JobBase` and `JobContextBase` from
   # `package:async_job/engine.dart`, a protocol that can change in a minor
   # release of the core.
-  async_job: '>=1.0.0 <1.1.0'
+  async_job: '>=1.1.0 <1.2.0'
   flutter:
     sdk: flutter
 

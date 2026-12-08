@@ -1,3 +1,13 @@
+## 1.1.0
+
+* scopo runs on `async_job` 1.1 and holds it to `>=1.1.0 <1.2.0`. One
+  re-exported member changes: `JobContext.join` takes an optional `onCancel`, a
+  callback that hears a cancellation the job accepts while the action runs, in
+  the place of `ctx.onCancel` around one call. A class that implements
+  `JobContext` or `ScopeInitContext` by hand adds the parameter to compile. The
+  rest of the release is the engine protocol, which scopo's own initialization
+  job inherits unchanged, and the fixes of `async_job` 1.1.1.
+
 ## 1.0.0
 
 * From 1.0.0 on, scopo follows semantic versioning. A new section of the
