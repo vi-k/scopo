@@ -6,7 +6,7 @@
   the place of `ctx.onCancel` around one call. A class that implements
   `JobContext` or `ScopeInitContext` by hand adds the parameter to compile. The
   rest of the release is the engine protocol, which scopo's own initialization
-  job inherits unchanged, and the fixes of `async_job` 1.1.1.
+  job inherits unchanged.
 
 ## 1.0.0
 
